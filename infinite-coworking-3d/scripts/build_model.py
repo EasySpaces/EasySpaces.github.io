@@ -358,7 +358,7 @@ for f, mname in (("teal", "Fabric_Teal"), ("char", "Fabric_Charcoal"), ("oat", "
             x = -h + 0.12 + (w - 0.24) * (i + 1) / n
             b.box(x - 0.004, -0.27, 0.40, x + 0.004, 0.43, 0.405, "Plastic_DarkGrey")
 
-    for nm, w in (("sofa_long", 2.6), ("sofa_2", 2.0), ("loveseat", 1.55)):
+    for nm, w in (("sofa_long", 2.6), ("sofa_2", 2.0), ("loveseat", 1.55), ("sofa_mod1", 1.0)):
         mb = MB()
         sofa(mb, w)
         PROTO[f"{nm}_{f}"] = mb.mesh(f"P_{nm}_{f}")
@@ -375,6 +375,21 @@ for f, mname in (("teal", "Fabric_Teal"), ("char", "Fabric_Charcoal"), ("oat", "
         b.box(-0.38, -0.40, 0.05, 0.38, 0.40, 0.15, "Wood_Oak")
         lc = MB()
         lounge_chair(b, m, 0.78)
+
+
+@proto("coffee_table_long")
+def _(b):  # 0.7 x 1.6 m low table, long axis along Y
+    b.box(-0.35, -0.80, 0.37, 0.35, 0.80, 0.40, "Wood_Oak")
+    for sx in (-0.30, 0.30):
+        for sy in (-0.74, 0.74):
+            b.box(sx - 0.015, sy - 0.015, 0, sx + 0.015, sy + 0.015, 0.37, "Metal_Black")
+
+
+@proto("table_sq")
+def _(b):  # small square occasional table between lounge chairs
+    b.box(-0.22, -0.22, 0.50, 0.22, 0.22, 0.53, "Wood_Oak")
+    b.box(-0.20, -0.20, 0.0, 0.20, 0.20, 0.02, "Metal_Black")
+    b.box(-0.02, -0.02, 0.0, 0.02, 0.02, 0.50, "Metal_Black")
 
 
 @proto("coffee_table")
@@ -743,7 +758,18 @@ for o, c, cen, wpx, sign, is_open, glassy, rid, kind in DOORS:
         leaves = []          # lobby doors shown held open on magnetic hold-opens (folded flat)
     for hinge, lw in leaves:
         lw_abs = abs(lw)
-        if is_open:
+        local_in = 1 if (inward.x > 0 or inward.y > 0) else -1
+        if o == "V":
+            local_in = 1 if inward.x < 0 else -1
+        if is_open == 2:
+            # sliding glass door, parked open on the corridor face over the wall
+            yo = -local_in * 0.07
+            mb.box(-w / 2 - w + 0.02, yo - 0.012, 0.0, -w / 2 + 0.05, yo + 0.012, DOORH - 0.02, "Glass_Clear")
+            mb.box(-w / 2 - w + 0.02, yo - 0.025, 0.0, -w / 2 - w + 0.07, yo + 0.025, DOORH - 0.02, "Metal_Black")
+            mb.box(-w / 2, yo - 0.025, 0.0, -w / 2 + 0.05, yo + 0.025, DOORH - 0.02, "Metal_Black")
+            mb.box(-w / 2 - w, yo - 0.03, DOORH, w / 2, yo + 0.03, DOORH + 0.08, "Metal_Black")  # track
+            mb.box(-w / 2 - 0.02, yo - 0.06 * local_in - 0.01, 0.9, -w / 2 + 0.0, yo - 0.06 * local_in + 0.01, 1.3, "Steel_Brushed")
+        elif is_open:
             # leaf swung 90 deg into the room, along the inward axis
             ang = math.pi / 2
             local_in = 1 if (inward.x > 0 or inward.y > 0) else -1
@@ -766,7 +792,7 @@ for o, c, cen, wpx, sign, is_open, glassy, rid, kind in DOORS:
     if o == "V":
         # local +X maps to model +Y; local +Y maps to model -X
         pass
-    new_obj(f"Door_{rid}_{'open' if is_open else 'closed'}", mb.mesh(f"Door_{rid}"), cd,
+    new_obj(f"Door_{rid}_{['closed', 'open', 'sliding'][is_open]}", mb.mesh(f"Door_{rid}"), cd,
             (mid.x, mid.y, 0), rz)
 
 # ------------------------------------------------------------- furniture
@@ -922,7 +948,7 @@ def lounge_set(rid):
         mx, my = P(x, y)
         rz = face_rot(mx, my, *P(tx, ty)) if tx is not None else 0.0
         pname = piece
-        if piece in ("lounge_chair", "sofa_long", "sofa_2", "loveseat", "ottoman", "glider"):
+        if piece in ("lounge_chair", "sofa_long", "sofa_2", "loveseat", "sofa_mod1", "ottoman", "glider"):
             pname = f"{piece}_{fab}"
         place(pname, mx, my, rz, fcoll(rid), f"Lounge_{rid}_{piece}")
 
@@ -958,7 +984,7 @@ for rid, name, kind, rect, doors, fl in ROOMS:
     elif kind == "meet_round":
         round_meeting(rid, rm)
         if rid in SIDE_TABLE_ROOMS:
-            place("side_table", x0 + 0.35, y1 - 0.35, 0, c, f"SideTable_{rid}")
+            place("side_table", *P(*SIDE_TABLES[rid]), 0, c, f"SideTable_{rid}")
         if rid in ("11B", "11F", "11H", "11-114", "11-125"):
             tv(rid, rm, "N" if rid in ("11B", "11F", "11H") else "E")
     elif kind in ("lounge_11A", "lounge_11J"):

@@ -35,7 +35,13 @@ Scale: Blender metres, real-world size. Origin: the southwest extreme of the flo
 
 ## Items flagged before building
 
-1. **The "Lounge Furniture Plan v1" sheet was not attached.** Only the *Existing Conditions / Furnished Plan v1* was available. It has no highlighted lounge furniture and no numbered lounge key. The lounge piece **counts** follow the brief (11A: 6, 11J: 8, 11-616: 11, 11-806: 3, side tables in 11-114, 11B, 11F, 11H). **Positions** follow the CAD furniture blocks visible on v1 where they exist, and are otherwise estimated. Every piece is in `LOUNGE` in `plan_data.py`, so it can be moved once the real key is available.
+1. **Lounge furniture** follows *"Lounge Furniture Plan v1"* (11/27/2026), the highlighted pieces and numbered key. That sheet was mapped onto the v1 plan's pixel grid using the column grid (scale 0.967), and every piece is listed in `LOUNGE` / `SIDE_TABLES` in `plan_data.py`:
+   - **11A** (6): two armchairs on the west wall with a small square table between them, a long low table, and side tables in the NE and SE corners.
+   - **11J** (8): a two-module sofa on the west wall, a long low table, two armchairs on the east wall with a small square table between them, and round side tables in the NW and SW corners.
+   - **11-616** (11): two armchairs, a sofa facing west, and a 2-m sofa plus single-seat end module facing north (west group). An armchair, coffee table and sofa (centre-north group). A sofa, coffee table and angled armchair (south-east group). The key says this assignment is estimated. The square block at the centre is not highlighted and is left out.
+   - **11-806** (3): lounge chair against the south wall, side table, ottoman.
+   - **Side tables** (4): 11-114 NW corner, 11B NE, 11F NE, 11H NW. These rooms have no lounge seating.
+   - Piece types and upholstery colours are my choice. The key identifies pieces, not products. 11A and 11J doors are sliding doors on the south wall, following the arrows on the lounge sheet.
 2. **No dimension strings on the sheet.** Every size comes from the graphic scale (0'–32' bar = 229 px, so 7.16 px/ft), cross-checked against the 30'-0" column bays.
 3. **Unreadable labels.** The room "BLRC" by the women's WC is illegible and is kept as drawn. About 10 rooms have no number; they are named `E-U1…E-U4`, `SW-A`, `SW-B`, `S-C…S-F`. The number **11-124 appears twice** on the plan; the west-wing copy is named `11-124W`.
 

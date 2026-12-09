@@ -115,10 +115,10 @@ ROOMS = [
     ("STAIR-W", "Exit Stair (West)", "stair", (635, 615, 690, 738), [("S", 675, D, 0)], "sealed"),
     ("11-701", "Printer", "printer", (478, 738, 510, 812), [("S", 494, D, 1)], "lvt"),
     ("11-811", "Storage", "stor", (510, 738, 605, 812), [("S", 592, D, 0)], "sealed"),
-    ("11J", "Small Conference (Lounge)", "lounge_11J", (678, 740, 768, 812), [("E", 798, D, 1)], "carpet"),
+    ("11J", "Small Conference (Lounge)", "lounge_11J", (678, 740, 768, 812), [("S", 754, D, 2)], "carpet"),
     ("11-002", "Elevator Lobby", "lobby", (768, 500, 835, 740), [("N", 801, 6.0, 1), ("S", 801, 6.0, 1)], "porcelain"),
     # --- south of core: meeting rooms
-    ("11A", "Small Conference (Lounge)", "lounge_11A", (838, 740, 910, 812), [("S", 897, D, 1)], "carpet"),
+    ("11A", "Small Conference (Lounge)", "lounge_11A", (838, 740, 910, 812), [("S", 880, D, 2)], "carpet"),
     ("11B", "Small AV", "meet_round", (910, 740, 980, 812), [("S", 968, D, 1)], "carpet"),
     ("11C", "Large AV", "conf_large", (980, 740, 1120, 812), [("S", 1106, D, 1)], "carpet"),
     ("11F", "Small Conference", "meet_round", (1163, 740, 1228, 812), [("S", 1215, D, 1)], "carpet"),
@@ -216,44 +216,48 @@ DESK_ZONES = {
 # Lounge furniture, explicit (piece, px x, px y, look-at px x, px y, fabric)
 # Counts follow the brief's lounge key; positions follow the CAD blocks on v1.
 LOUNGE = {
-    "11-616": [
-        ("sofa_long", 862, 425, 862, 380, "oat"),
-        ("lounge_chair", 841, 352, 860, 395, "teal"),
-        ("lounge_chair", 822, 386, 862, 392, "teal"),
-        ("sofa_2", 887, 362, 850, 362, "char"),
-        ("side_table", 911, 395, None, None, None),
-        ("coffee_table", 952, 347, None, None, None),
-        ("sofa_2", 952, 375, 952, 340, "oat"),
-        ("lounge_chair", 922, 330, 952, 350, "teal"),
-        ("sofa_2", 957, 406, 957, 440, "char"),
-        ("coffee_table", 956, 434, None, None, None),
-        ("lounge_chair", 990, 448, 958, 432, "teal"),
+    # From "Lounge Furniture Plan v1" (highlighted pieces), mapped to v1 plan px
+    # via the column grid (x_v1 = 204 + (x - 230) / 0.967, y_v1 = 213 + (y - 200) / 0.967).
+    "11-616": [  # 11 pieces (assignment estimated on the key)
+        ("lounge_chair", 843, 354, 866, 388, "teal"),
+        ("lounge_chair", 824, 384, 866, 390, "teal"),
+        ("sofa_2", 887, 360, 850, 360, "oat"),
+        ("sofa_2", 851, 420, 851, 380, "char"),
+        ("sofa_mod1", 887, 420, 887, 380, "char"),
+        ("lounge_chair", 924, 333, 953, 347, "teal"),
+        ("coffee_table", 954, 347, None, None, None),
+        ("sofa_2", 954, 375, 954, 340, "oat"),
+        ("sofa_2", 959, 408, 959, 440, "char"),
+        ("coffee_table", 958, 434, None, None, None),
+        ("lounge_chair", 990, 446, 958, 434, "teal"),
     ],
-    "11A": [
-        ("loveseat", 850, 777, 880, 777, "char"),
-        ("coffee_table_r", 873, 777, None, None, None),
-        ("lounge_chair", 896, 764, 873, 777, "teal"),
-        ("lounge_chair", 873, 754, 873, 790, "teal"),
-        ("side_table", 848, 750, None, None, None),
-        ("ottoman", 873, 799, None, None, "teal"),
+    "11J": [  # 8 pieces
+        ("sofa_mod1", 690, 763, 720, 763, "oat"),
+        ("sofa_mod1", 690, 787, 720, 787, "oat"),
+        ("coffee_table_long", 721, 775, None, None, None),
+        ("lounge_chair", 753, 762, 721, 762, "teal"),
+        ("lounge_chair", 753, 792, 721, 792, "teal"),
+        ("table_sq", 752, 777, None, None, None),
+        ("side_table", 686, 747, None, None, None),
+        ("side_table", 686, 803, None, None, None),
     ],
-    "11J": [
-        ("loveseat", 690, 775, 720, 775, "oat"),
-        ("coffee_table_r", 713, 775, None, None, None),
-        ("lounge_chair", 740, 757, 713, 775, "teal"),
-        ("lounge_chair", 740, 782, 713, 775, "teal"),
-        ("lounge_chair", 713, 752, 713, 790, "char"),
-        ("side_table", 688, 750, None, None, None),
-        ("side_table", 688, 801, None, None, None),
-        ("ottoman", 713, 800, None, None, "teal"),
+    "11A": [  # 6 pieces
+        ("lounge_chair", 852, 761, 880, 761, "teal"),
+        ("lounge_chair", 852, 788, 880, 788, "teal"),
+        ("table_sq", 851, 775, None, None, None),
+        ("coffee_table_long", 875, 775, None, None, None),
+        ("side_table", 904, 747, None, None, None),
+        ("side_table", 904, 802, None, None, None),
     ],
-    "11-806": [
-        ("glider", 1482, 772, 1455, 780, "teal"),
-        ("ottoman", 1462, 776, None, None, "oat"),
-        ("side_table", 1499, 752, None, None, None),
+    "11-806": [  # 3 pieces
+        ("glider", 1482, 800, 1482, 760, "teal"),
+        ("side_table", 1497, 803, None, None, None),
+        ("ottoman", 1499, 786, None, None, "oat"),
     ],
 }
-SIDE_TABLE_ROOMS = ["11-114", "11B", "11F", "11H"]
+# Side tables (key 5): corner positions as highlighted, v1 px
+SIDE_TABLES = {"11-114": (380, 332), "11B": (972, 748), "11F": (1220, 748), "11H": (1333, 748)}
+SIDE_TABLE_ROOMS = list(SIDE_TABLES)
 
 PLANTS = [(762, 300), (1068, 490), (205, 378), (440, 412), (205, 790),
           (1792, 300), (760, 490), (1792, 870), (395, 838)]
@@ -271,12 +275,12 @@ STILLS = [
     ("01_Entry_ElevatorLobby", (801, 715), 1.6, (860, 380), 1.2, 18),
     ("02_OpenDesks_11-118", (334, 792), 1.65, (300, 430), 0.9, 18),
     ("03_Lounge_11-616", (1060, 488), 1.65, (830, 350), 0.8, 18),
-    ("04_Lounge_11J", (762, 806), 1.55, (690, 760), 0.6, 16),
-    ("05_Lounge_11A", (903, 792), 1.55, (845, 762), 0.6, 16),
+    ("04_Lounge_11J", (765, 806), 1.6, (690, 768), 0.5, 16),
+    ("05_Lounge_11A", (897, 807), 1.6, (845, 765), 0.5, 16),
     ("06_Conference_11C", (1088, 805), 1.6, (985, 758), 0.9, 16),
     ("07_Conference_LargeAV_11-110", (309, 366), 1.6, (200, 300), 0.9, 16),
     ("08_PrivateOffice_11-173", (1082, 852), 1.6, (955, 930), 0.8, 16),
     ("09_PrivateOffice_11-136", (1293, 333), 1.6, (1240, 460), 0.8, 16),
     ("10_Pantry_11-886", (1135, 488), 1.6, (1110, 320), 1.0, 18),
-    ("11_MothersRoom_11-806", (1452, 808), 1.5, (1495, 750), 0.7, 16),
+    ("11_MothersRoom_11-806", (1442, 748), 1.6, (1495, 800), 0.6, 16),
 ]
