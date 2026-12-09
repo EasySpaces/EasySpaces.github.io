@@ -1,0 +1,792 @@
+{
+ "rooms": [
+  [
+   "11-111",
+   "Private Office",
+   "office",
+   10.9,
+   11.9,
+   129
+  ],
+  [
+   "11-112",
+   "Private Office",
+   "office",
+   10.2,
+   11.9,
+   121
+  ],
+  [
+   "11-128",
+   "Private Office",
+   "office",
+   10.1,
+   11.9,
+   119
+  ],
+  [
+   "11-129",
+   "Private Office",
+   "office",
+   10.1,
+   11.9,
+   119
+  ],
+  [
+   "11-131",
+   "Private Office",
+   "office",
+   10.1,
+   11.9,
+   119
+  ],
+  [
+   "11-133",
+   "Private Office",
+   "office",
+   10.9,
+   11.9,
+   129
+  ],
+  [
+   "11-135",
+   "Private Office",
+   "office",
+   19.7,
+   10.5,
+   206
+  ],
+  [
+   "11-139",
+   "Private Office",
+   "office",
+   9.8,
+   10.5,
+   102
+  ],
+  [
+   "11-142",
+   "Private Office",
+   "office",
+   18.3,
+   10.5,
+   192
+  ],
+  [
+   "11-145",
+   "Private Office",
+   "office",
+   22.5,
+   10.5,
+   236
+  ],
+  [
+   "11-110",
+   "Large AV",
+   "conf_large",
+   16.8,
+   11.2,
+   187
+  ],
+  [
+   "11-114",
+   "Small AV",
+   "meet_round",
+   11.2,
+   10.5,
+   117
+  ],
+  [
+   "11-113",
+   "Private Office",
+   "office",
+   12.8,
+   6.4,
+   83
+  ],
+  [
+   "11-115",
+   "Private Office",
+   "office",
+   12.8,
+   6.6,
+   84
+  ],
+  [
+   "11-117",
+   "Private Office",
+   "office",
+   12.8,
+   6.6,
+   84
+  ],
+  [
+   "11-130",
+   "Private Office",
+   "office",
+   9.8,
+   13.0,
+   127
+  ],
+  [
+   "11-132",
+   "F&B",
+   "fb",
+   9.8,
+   13.0,
+   127
+  ],
+  [
+   "11-126",
+   "Mail Room",
+   "mail",
+   19.6,
+   6.6,
+   128
+  ],
+  [
+   "11-125",
+   "Small Conference",
+   "meet_round",
+   11.2,
+   10.8,
+   120
+  ],
+  [
+   "11-103",
+   "Private Office",
+   "office",
+   17.2,
+   11.2,
+   192
+  ],
+  [
+   "11-836",
+   "Trash",
+   "trash",
+   8.7,
+   7.7,
+   67
+  ],
+  [
+   "11-801",
+   "IT",
+   "it",
+   13.3,
+   12.6,
+   167
+  ],
+  [
+   "11-839",
+   "Elec Room",
+   "elec",
+   7.7,
+   11.9,
+   91
+  ],
+  [
+   "11-120",
+   "Private Office",
+   "office",
+   8.7,
+   9.8,
+   85
+  ],
+  [
+   "11-122",
+   "Private Office",
+   "office",
+   8.7,
+   6.3,
+   54
+  ],
+  [
+   "11-124W",
+   "Private Office",
+   "office",
+   8.7,
+   9.5,
+   82
+  ],
+  [
+   "11-871",
+   "Mech",
+   "mech",
+   13.3,
+   20.7,
+   274
+  ],
+  [
+   "STAIR-W",
+   "Exit Stair (West)",
+   "stair",
+   7.7,
+   17.2,
+   132
+  ],
+  [
+   "11-701",
+   "Printer",
+   "printer",
+   4.5,
+   10.3,
+   46
+  ],
+  [
+   "11-811",
+   "Storage",
+   "stor",
+   13.3,
+   10.3,
+   137
+  ],
+  [
+   "11J",
+   "Small Conference (Lounge)",
+   "lounge_11J",
+   12.6,
+   10.1,
+   126
+  ],
+  [
+   "11-002",
+   "Elevator Lobby",
+   "lobby",
+   9.4,
+   33.5,
+   314
+  ],
+  [
+   "11A",
+   "Small Conference (Lounge)",
+   "lounge_11A",
+   10.1,
+   10.1,
+   101
+  ],
+  [
+   "11B",
+   "Small AV",
+   "meet_round",
+   9.8,
+   10.1,
+   98
+  ],
+  [
+   "11C",
+   "Large AV",
+   "conf_large",
+   19.6,
+   10.1,
+   197
+  ],
+  [
+   "11F",
+   "Small Conference",
+   "meet_round",
+   9.1,
+   10.1,
+   91
+  ],
+  [
+   "11G",
+   "Small Conference",
+   "conf_med",
+   13.5,
+   10.1,
+   136
+  ],
+  [
+   "11H",
+   "Small Conference",
+   "meet_round",
+   9.1,
+   10.1,
+   91
+  ],
+  [
+   "TOILET-VEST",
+   "Toilet Vestibule",
+   "vestibule",
+   9.4,
+   4.5,
+   42
+  ],
+  [
+   "11-751",
+   "Men's WC",
+   "wc_men",
+   10.8,
+   23.5,
+   252
+  ],
+  [
+   "SE-VEST",
+   "SE Vestibule",
+   "vestibule",
+   7.0,
+   4.5,
+   31
+  ],
+  [
+   "110",
+   "Electrical Room",
+   "elec",
+   7.0,
+   13.0,
+   91
+  ],
+  [
+   "BLRC",
+   "BLRC (label illegible)",
+   "closet",
+   8.1,
+   9.6,
+   78
+  ],
+  [
+   "11-741",
+   "Women's WC",
+   "wc_women",
+   11.2,
+   23.5,
+   262
+  ],
+  [
+   "CLOSET",
+   "Closet",
+   "closet",
+   8.0,
+   5.2,
+   41
+  ],
+  [
+   "FA-TERM",
+   "Fire Alarm Terminal",
+   "closet",
+   8.0,
+   4.9,
+   39
+  ],
+  [
+   "STAIR-E",
+   "Exit Stair (East)",
+   "stair",
+   7.4,
+   17.5,
+   129
+  ],
+  [
+   "TELECOM-E",
+   "Telecom Riser Rm",
+   "telecom",
+   7.4,
+   5.6,
+   41
+  ],
+  [
+   "11-821",
+   "JC (Janitor)",
+   "janitor",
+   7.4,
+   10.5,
+   78
+  ],
+  [
+   "11-752",
+   "Restroom",
+   "wc_unisex",
+   11.9,
+   16.8,
+   199
+  ],
+  [
+   "11-742",
+   "Restroom",
+   "wc_unisex",
+   11.9,
+   16.8,
+   199
+  ],
+  [
+   "11-806",
+   "Mother's Room",
+   "mother",
+   10.2,
+   10.1,
+   103
+  ],
+  [
+   "11-702",
+   "Printer",
+   "printer",
+   4.2,
+   7.3,
+   30
+  ],
+  [
+   "11-124",
+   "Private Office",
+   "office",
+   6.1,
+   19.6,
+   120
+  ],
+  [
+   "11-136",
+   "Private Office",
+   "office",
+   9.9,
+   19.6,
+   194
+  ],
+  [
+   "11-138",
+   "Private Office",
+   "office",
+   9.9,
+   19.6,
+   194
+  ],
+  [
+   "11-141",
+   "Private Office",
+   "office",
+   10.6,
+   19.6,
+   208
+  ],
+  [
+   "11-152",
+   "Private Office",
+   "office",
+   6.4,
+   14.4,
+   92
+  ],
+  [
+   "11-144",
+   "Private Office",
+   "office",
+   6.6,
+   14.4,
+   94
+  ],
+  [
+   "11-150",
+   "Private Office",
+   "office",
+   6.4,
+   5.2,
+   33
+  ],
+  [
+   "11-148",
+   "Private Office",
+   "office",
+   6.6,
+   5.2,
+   34
+  ],
+  [
+   "11-146",
+   "Private Office",
+   "office",
+   4.7,
+   7.0,
+   33
+  ],
+  [
+   "11-154",
+   "Private Office",
+   "office",
+   5.0,
+   7.0,
+   35
+  ],
+  [
+   "11-147",
+   "Private Office",
+   "office",
+   4.7,
+   10.1,
+   48
+  ],
+  [
+   "11-155",
+   "Private Office",
+   "office",
+   5.0,
+   10.1,
+   51
+  ],
+  [
+   "11-149",
+   "Private Office",
+   "office",
+   4.7,
+   6.3,
+   30
+  ],
+  [
+   "11-157",
+   "Private Office",
+   "office",
+   5.0,
+   6.3,
+   32
+  ],
+  [
+   "11-158",
+   "Private Office",
+   "office",
+   5.0,
+   7.0,
+   35
+  ],
+  [
+   "11-160",
+   "Private Office",
+   "office",
+   5.0,
+   10.5,
+   53
+  ],
+  [
+   "11-161",
+   "Private Office",
+   "office",
+   5.0,
+   9.8,
+   49
+  ],
+  [
+   "11-163",
+   "Private Office",
+   "office",
+   5.0,
+   9.8,
+   49
+  ],
+  [
+   "11-164",
+   "Private Office",
+   "office",
+   5.0,
+   7.3,
+   37
+  ],
+  [
+   "11-151",
+   "Private Office",
+   "office",
+   4.7,
+   7.3,
+   34
+  ],
+  [
+   "11-156",
+   "Private Office",
+   "office",
+   17.0,
+   25.1,
+   428
+  ],
+  [
+   "E-U1",
+   "Office (unlabeled)",
+   "office",
+   9.4,
+   10.5,
+   98
+  ],
+  [
+   "E-U2",
+   "Office (unlabeled)",
+   "office",
+   7.7,
+   10.5,
+   80
+  ],
+  [
+   "11-159",
+   "Private Office",
+   "office",
+   17.0,
+   9.8,
+   167
+  ],
+  [
+   "E-U3",
+   "Office (unlabeled)",
+   "office",
+   9.4,
+   10.5,
+   98
+  ],
+  [
+   "E-U4",
+   "Office (unlabeled)",
+   "office",
+   7.7,
+   10.5,
+   80
+  ],
+  [
+   "11-162",
+   "Private Office",
+   "office",
+   17.0,
+   26.5,
+   452
+  ],
+  [
+   "SW-A",
+   "Meeting Room (unlabeled)",
+   "meet_round",
+   9.1,
+   9.8,
+   89
+  ],
+  [
+   "SW-B",
+   "Office (unlabeled)",
+   "office",
+   9.1,
+   9.8,
+   89
+  ],
+  [
+   "11-102",
+   "Private Office",
+   "office",
+   17.2,
+   23.0,
+   396
+  ],
+  [
+   "11-101",
+   "Private Office",
+   "office",
+   17.7,
+   24.7,
+   438
+  ],
+  [
+   "S-C",
+   "Meeting Room (unlabeled)",
+   "meet_round",
+   9.1,
+   9.8,
+   89
+  ],
+  [
+   "S-D",
+   "Office (unlabeled)",
+   "office",
+   9.1,
+   6.3,
+   57
+  ],
+  [
+   "S-E",
+   "Office (unlabeled)",
+   "office",
+   9.1,
+   9.8,
+   89
+  ],
+  [
+   "11-174",
+   "Private Office",
+   "office",
+   20.3,
+   27.0,
+   546
+  ],
+  [
+   "S-F",
+   "Office (unlabeled)",
+   "office",
+   8.8,
+   13.3,
+   117
+  ],
+  [
+   "11-173",
+   "Private Office",
+   "office",
+   19.8,
+   13.3,
+   263
+  ],
+  [
+   "11-172",
+   "Private Office",
+   "office",
+   10.1,
+   13.3,
+   133
+  ],
+  [
+   "11-171",
+   "Private Office",
+   "office",
+   10.3,
+   13.3,
+   137
+  ],
+  [
+   "11-170",
+   "Private Office",
+   "office",
+   10.1,
+   13.3,
+   133
+  ],
+  [
+   "11-169",
+   "Private Office",
+   "office",
+   10.1,
+   13.3,
+   133
+  ],
+  [
+   "11-168",
+   "Private Office",
+   "office",
+   11.2,
+   13.3,
+   148
+  ],
+  [
+   "11-167",
+   "Private Office",
+   "office",
+   11.0,
+   13.3,
+   146
+  ],
+  [
+   "11-166",
+   "Private Office",
+   "office",
+   9.9,
+   13.3,
+   132
+  ],
+  [
+   "11-165",
+   "Private Office",
+   "office",
+   9.8,
+   13.3,
+   130
+  ]
+ ],
+ "walk_length_m": 195.3,
+ "walk_frames": 4260,
+ "lights": 436,
+ "walls": 240
+}
